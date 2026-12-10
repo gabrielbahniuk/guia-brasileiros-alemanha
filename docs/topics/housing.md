@@ -14,6 +14,5 @@
 
 ###### Moradia compartilhada:
 
-- [WG-Gesucht](https://www.wg-gesucht.de/)
 
 **Dica prática:** tenha documentos preparados e responda anúncios rapidamente, pois a concorrência costuma ser alta.
